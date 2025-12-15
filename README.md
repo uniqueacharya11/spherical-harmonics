@@ -13,7 +13,9 @@ this is inbuilt generator of sphercical harmonics
 
 
 ## Run
-- python main.py
+- plmv.py
+## Future modification
+- turn it into an app that has inbuilt controllers to set l,m values with live transitions.
 
 ## License
 - Add your license info here.
