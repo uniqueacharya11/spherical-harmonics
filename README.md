@@ -1,5 +1,5 @@
-# Project Title
-Spherical harmonics plot
+# Spherical harmonics plot
+This is simple codeline to generate spherical harmonics and plot it on a 3D graph
 
 ## Setup
 install  libraries
