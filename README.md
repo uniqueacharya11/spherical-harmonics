@@ -1,16 +1,16 @@
 # Project Title
-
-Short description of what this project does.
+Spherical harmonics plot
 
 ## Setup
+install  libraries
+numpy
+seaborn
+scipy
 
-1. Create and activate a virtual environment:
-   - python -m venv venv
-   - (Windows) venv\Scripts\activate
-   - (macOS/Linux) source venv/bin/activate
+from scipy.special import sph_harm_y
+this is inbuilt generator of sphercical harmonics
 
-2. Install dependencies:
-   - pip install -r requirements.txt
+
 
 ## Run
 - python main.py
